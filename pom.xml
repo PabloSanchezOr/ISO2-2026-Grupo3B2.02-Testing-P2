@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>es.uclm.esi.iso2</groupId>
-    <artifactId>testing-p2-becas</artifactId>
+    <artifactId>ISO2-2026-Grupo3B2.02-Testing-P2</artifactId>
     <version>0.1.0-SNAPSHOT</version>
 
     <properties>

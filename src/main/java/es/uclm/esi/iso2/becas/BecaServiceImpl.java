@@ -28,7 +28,7 @@ public class BecaServiceImpl implements IBecaService {
         }
 
         if (elegibles.size() > 1) {
-            throw new IllegalStateException("Ambigüedad detectada: el estudiante cumple requisitos para múltiples becas: " + elegibles);
+            throw new BecaAmbiguaException(elegibles);
         }
 
         return elegibles.isEmpty() ? TipoBeca.SIN_BECA : elegibles.get(0);
