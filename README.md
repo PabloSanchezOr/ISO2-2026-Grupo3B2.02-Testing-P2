@@ -1,31 +1,66 @@
 # ISO2-2026-Grupo3B2.02-Testing-P2
 
-# Problema 2 · Tipología de Beca (`ISO2-2026-Grupo3B2.02-Testing-P2`)
+# Problema 2 · Tipología de Beca
 
 - **Asignatura:** Ingeniería del Software II (curso 2026/27) — UCLM · Grupo `3B2.02`
-- **Paso 1 (Implementación Maven en `develop` bajo principios SOLID):** Realizado por **Pareja 2** (Pedro de la Fuente Pintado y Pablo Sánchez Orozco).
+- **Paso 1 (implementación Maven en `develop`, principios SOLID):** Pareja 2 (Pedro de la Fuente Pintado y Pablo Sánchez Orozco).
+- **Paso 2 (casos de prueba, PDF):** Equipo 3 (Javier, Marcos e Inés).
+- **Paso 3 (tests JUnit, Surefire y JaCoCo en la rama `hotfix`):** Pareja 1 (Jorge y Carlos).
 
-## Descripción del Problema
+## Descripción del problema
 
-Sistema en Java que determina la tipología de beca asignada a un estudiante (`TipoBeca`) a partir de sus datos académicos, económicos y personales encapsulados en `Estudiante`.
+A partir de la nota media, la renta familiar, la distancia al campus, el grado de discapacidad y el número de hermanos de un estudiante, el programa devuelve la beca que le corresponde (`TipoBeca`).
 
-## Estructura del Proyecto
+Reglas del enunciado:
 
-- `es.uclm.esi.iso2.becas.Estudiante`: Modelo de datos inmutable con validación de rangos en constructor.
-- `es.uclm.esi.iso2.becas.TipoBeca`: Enumerado con las modalidades de beca contempladas.
-- `es.uclm.esi.iso2.becas.IBecaService`: Interfaz que define el contrato del servicio de asignación.
-- `es.uclm.esi.iso2.becas.BecaServiceImpl`: Implementación de la lógica de negocio para determinar la beca.
-- `es.uclm.esi.iso2.becas.Main`: Clase principal de demostración por consola.
+| Beca | Requisitos |
+| :--- | :--- |
+| Excelencia | nota ≥ 8,5 y renta < 30.000 € |
+| Residencia | 6,5 ≤ nota ≤ 8,4, renta < 20.000 € y distancia > 50 km |
+| Familia Numerosa | nota ≥ 5,0, renta < 15.000 € y 3 o más hermanos |
+| Inclusión | discapacidad ≥ 33 % y nota ≥ 5,0 |
 
-## Decisiones de Diseño
+## Estructura del proyecto
 
-- **D-01 (Encapsulación y validación en constructor):** Se validan los rangos de entrada en el constructor de `Estudiante` lanzando `IllegalArgumentException` ante datos imposibles (notas fuera de `[0, 10]`, rentas, distancias o hermanos negativos, o grado de discapacidad fuera de `[0, 100]`).
-- **D-02 (Gestión de ambigüedades):** El enunciado establece que no puede haber ambigüedades en la asignación. Si un perfil cumple simultáneamente los requisitos de dos o más becas, `BecaServiceImpl` lanza `IllegalStateException` indicando el conflicto.
-- **D-03 (Arquitectura SOLID):** Se desacopla el contrato (`IBecaService`) de su implementación (`BecaServiceImpl`) y de la salida por consola (`Main`) para facilitar el diseño de casos de prueba (Paso 2) y la automatización posterior con JUnit y JaCoCo (Paso 3).
+- `Estudiante`: datos del estudiante. Es inmutable y valida los rangos en el constructor.
+- `TipoBeca`: enumerado con las becas posibles y `SIN_BECA`.
+- `IBecaService`: contrato del servicio. El método a probar es `determinarBeca(Estudiante)`.
+- `BecaServiceImpl`: lógica de negocio.
+- `BecaAmbiguaException`: excepción propia para cuando se cumplen varias becas.
+- `Main`: ejemplo de uso por consola.
 
-## Compilación y Ejecución
+## Decisiones de diseño
 
-Requisitos: **Java 17** y **Apache Maven 3.x**.
+- **D-01 (validación en el constructor):** `Estudiante` lanza `IllegalArgumentException` si la nota no está en [0, 10], si renta, distancia o hermanos son negativos, o si la discapacidad no está en [0, 100]. Los límites son inclusivos: 0 y 10 son válidos, y 0 y 100 también.
+- **D-02 (ambigüedades):** el enunciado dice que no puede haber ambigüedades. Si un estudiante cumple más de una beca, `determinarBeca` lanza `BecaAmbiguaException`, que extiende `IllegalStateException` y lleva la lista de becas en conflicto. No se elige una por prioridad.
+  - Ejemplo: nota 9,0, renta 10.000 €, distancia 10 km, discapacidad 40 % y 1 hermano cumple Excelencia e Inclusión, y lanza la excepción.
+- **D-03 (SOLID):** el contrato (`IBecaService`), la implementación (`BecaServiceImpl`) y la consola (`Main`) están separados para facilitar las pruebas.
+- **D-04 (notas entre 8,4 y 8,5):** la nota no se redondea. Con una nota de 8,45 no se cumple Excelencia (< 8,5) ni Residencia (> 8,4). Esa nota deja sin esas dos becas a propósito; el estudiante todavía puede recibir Familia Numerosa o Inclusión si cumple sus requisitos, y si no cumple ninguna el resultado es `SIN_BECA`.
+- **D-05 (límites exactos):** "menor", "inferior" y "supera" son comparaciones estrictas, y "mayor o igual", "igual o superior" y "entre" son inclusivas.
+  - Quedan fuera: renta de exactamente 30.000 € (Excelencia), 20.000 € (Residencia) o 15.000 € (Familia Numerosa), y distancia de exactamente 50 km.
+  - Quedan dentro: nota de 8,5 (Excelencia), 6,5 y 8,4 (Residencia), 5,0 (Familia Numerosa e Inclusión), 3 hermanos y discapacidad del 33 %.
+- **D-06 (ninguna beca):** si no se cumple ninguna regla, se devuelve `TipoBeca.SIN_BECA`.
+- **D-07 (estudiante nulo):** `determinarBeca(null)` lanza `NullPointerException`.
+
+## Compilación y ejecución
+
+Requisitos: Java 17 y Apache Maven 3.x.
 
 ```bash
 mvn clean compile
+java -cp target/classes es.uclm.esi.iso2.becas.Main
+```
+
+El proyecto se empaqueta con `mvn package`. No incluye tests: los escribe otro equipo en el Paso 3.
+
+## Ejemplos
+
+| Nota | Renta (€) | Distancia (km) | Discapacidad (%) | Hermanos | Resultado |
+| :-: | :-: | :-: | :-: | :-: | :--- |
+| 9,0 | 22.000 | 15 | 0 | 1 | Excelencia |
+| 7,0 | 18.000 | 60 | 0 | 0 | Residencia |
+| 6,0 | 10.000 | 10 | 0 | 3 | Familia Numerosa |
+| 5,5 | 40.000 | 10 | 33 | 0 | Inclusión |
+| 8,45 | 40.000 | 10 | 0 | 0 | Sin beca |
+| 9,0 | 10.000 | 10 | 40 | 1 | `BecaAmbiguaException` (Excelencia e Inclusión) |
+| 8,5 | 30.000 | 10 | 0 | 0 | Sin beca (renta en el límite) |
