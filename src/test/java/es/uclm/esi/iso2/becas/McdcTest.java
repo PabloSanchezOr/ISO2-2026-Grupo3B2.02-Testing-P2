@@ -15,6 +15,7 @@ import org.junit.jupiter.params.provider.CsvFileSource;
 @DisplayName("Apartado 9 · MC/DC")
 class McdcTest {
 
+    @DisplayName("Caso del PDF")
     @ParameterizedTest(name = "{0}: nota={1}, renta={2}, distancia={3}, discapacidad={4}, hermanos={5} -> {6}")
     @CsvFileSource(resources = "/becas-mcdc.csv", numLinesToSkip = 1)
     void casoDelPdf(String caso, double notaMedia, double rentaFamiliar, double distanciaKm,

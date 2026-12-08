@@ -12,6 +12,7 @@ import org.junit.jupiter.params.provider.CsvFileSource;
 @DisplayName("Apartado 7 · Pairwise (todos los pares de valores)")
 class PairwiseTest {
 
+    @DisplayName("Caso del PDF")
     @ParameterizedTest(name = "{0}: nota={1}, renta={2}, distancia={3}, discapacidad={4}, hermanos={5} -> {6}")
     @CsvFileSource(resources = "/becas-pairwise.csv", numLinesToSkip = 1)
     void casoDelPdf(String caso, double notaMedia, double rentaFamiliar, double distanciaKm,
