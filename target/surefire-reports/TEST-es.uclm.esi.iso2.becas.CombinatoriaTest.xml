@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.39" tests="288" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.42" tests="288" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="25"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="ES"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Android\Android Studio\jbr\bin"/>
-    <property name="sun.java.command" value="C:\Users\jpnov\AppData\Local\Temp\surefire7027823689720525107\surefirebooter-20261208201600238_3.jar C:\Users\jpnov\AppData\Local\Temp\surefire7027823689720525107 2026-12-08T20-16-00_091-jvmRun1 surefire-20261208201600238_1tmp surefire_0-20261208201600238_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\jpnov\AppData\Local\Temp\surefire17579775346786752246\surefirebooter-20261208201738758_3.jar C:\Users\jpnov\AppData\Local\Temp\surefire17579775346786752246 2026-12-08T20-17-38_625-jvmRun1 surefire-20261208201738758_1tmp surefire_0-20261208201738758_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\jpnov\AppData\Local\Temp\iso2-p2-final\target\test-classes;C:\Users\jpnov\AppData\Local\Temp\iso2-p2-final\target\classes;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.3\junit-jupiter-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.3\junit-jupiter-api-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\jpnov\.m2\repository\org\junit\platform\junit-platform-commons\1.11.3\junit-platform-commons-1.11.3.jar;C:\Users\jpnov\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.3\junit-jupiter-params-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.3\junit-jupiter-engine-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\junit\platform\junit-platform-engine\1.11.3\junit-platform-engine-1.11.3.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -32,7 +32,7 @@
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="intellij.os.virtualization" value="none"/>
     <property name="jbr.virtualization.information" value="Hyper-V role"/>
-    <property name="surefire.real.class.path" value="C:\Users\jpnov\AppData\Local\Temp\surefire7027823689720525107\surefirebooter-20261208201600238_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\jpnov\AppData\Local\Temp\surefire17579775346786752246\surefirebooter-20261208201738758_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="25.0.3+-15898627-b508.16"/>
@@ -61,292 +61,292 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="69.0"/>
   </properties>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[1]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.058"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[2]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[3]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[4]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[5]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[6]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[7]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[8]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[9]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[10]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.003"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[11]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[12]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[13]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[14]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[15]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[16]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[17]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[18]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[19]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[20]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[21]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[22]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[23]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[24]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[25]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[26]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[27]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[28]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[29]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[30]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[31]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[32]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[33]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[34]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[35]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[36]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[37]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[38]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[39]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[40]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[41]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[42]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[43]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[44]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[45]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[46]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[47]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[48]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[49]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[50]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[51]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[52]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.003"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[53]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[54]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[55]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[56]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[57]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[58]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[59]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[60]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[61]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[62]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[63]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[64]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[65]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[66]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[67]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[68]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[69]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[70]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[71]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[72]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[73]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[74]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[75]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[76]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[77]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[78]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[79]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[80]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[81]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[82]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[83]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[84]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[85]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[86]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[87]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[88]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[89]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[90]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[91]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[92]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[93]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[94]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[95]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[96]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[97]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[98]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[99]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[100]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[101]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[102]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[103]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[104]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[105]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[106]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[107]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[108]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[109]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[110]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[111]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[112]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[113]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[114]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[115]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[116]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[117]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[118]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[119]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[120]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[121]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[122]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[123]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[124]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[125]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[126]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[127]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[128]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[129]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[130]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[131]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[132]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[133]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[134]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[135]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[136]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[137]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[138]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[139]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[140]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[141]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[142]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[143]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[144]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[145]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[146]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[147]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[148]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[149]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[150]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[151]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[152]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[153]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[154]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[155]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[156]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[157]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[158]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[159]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[160]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[161]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[162]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[163]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[164]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[165]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[166]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[167]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[168]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[169]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[170]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[171]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[172]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[173]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[174]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[175]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[176]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[177]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[178]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[179]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[180]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[181]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[182]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[183]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[184]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[185]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[186]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[187]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[188]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[189]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[190]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[191]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[192]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[193]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[194]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[195]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[196]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[197]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[198]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[199]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[200]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[201]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[202]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[203]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[204]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[205]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[206]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[207]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[208]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[209]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[210]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[211]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[212]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[213]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[214]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[215]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[216]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[217]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[218]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[219]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[220]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[221]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[222]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[223]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[224]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[225]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[226]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[227]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[228]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[229]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[230]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[231]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[232]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[233]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[234]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[235]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[236]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[237]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[238]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[239]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[240]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[241]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[242]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[243]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[244]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[245]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[246]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[247]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[248]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[249]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[250]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[251]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[252]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[253]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[254]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[255]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[256]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[257]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[258]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[259]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[260]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[261]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[262]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[263]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[264]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[265]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[266]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[267]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[268]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[269]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[270]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[271]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[272]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[273]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[274]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[275]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[276]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[277]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[278]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[279]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[280]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[281]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[282]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[283]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[284]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[285]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[286]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[287]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
-  <testcase name="casoDelPdf(String, double, double, double, double, int, String)[288]" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-001: nota=4.99, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.056"/>
+  <testcase name="Caso del PDF CB-002: nota=4.99, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-003: nota=4.99, renta=14999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-004: nota=4.99, renta=14999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-005: nota=4.99, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-006: nota=4.99, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-007: nota=4.99, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-008: nota=4.99, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-009: nota=4.99, renta=15000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-010: nota=4.99, renta=15000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-011: nota=4.99, renta=15000, distancia=50, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-012: nota=4.99, renta=15000, distancia=50, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-013: nota=4.99, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-014: nota=4.99, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-015: nota=4.99, renta=15000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-016: nota=4.99, renta=15000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-017: nota=4.99, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-018: nota=4.99, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-019: nota=4.99, renta=19999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-020: nota=4.99, renta=19999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-021: nota=4.99, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-022: nota=4.99, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-023: nota=4.99, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-024: nota=4.99, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-025: nota=4.99, renta=20000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-026: nota=4.99, renta=20000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-027: nota=4.99, renta=20000, distancia=50, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-028: nota=4.99, renta=20000, distancia=50, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-029: nota=4.99, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-030: nota=4.99, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-031: nota=4.99, renta=20000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-032: nota=4.99, renta=20000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-033: nota=4.99, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-034: nota=4.99, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-035: nota=4.99, renta=29999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-036: nota=4.99, renta=29999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-037: nota=4.99, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-038: nota=4.99, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-039: nota=4.99, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-040: nota=4.99, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-041: nota=4.99, renta=30000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-042: nota=4.99, renta=30000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-043: nota=4.99, renta=30000, distancia=50, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-044: nota=4.99, renta=30000, distancia=50, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-045: nota=4.99, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-046: nota=4.99, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-047: nota=4.99, renta=30000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-048: nota=4.99, renta=30000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-049: nota=5.0, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-050: nota=5.0, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-051: nota=5.0, renta=14999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-052: nota=5.0, renta=14999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.006"/>
+  <testcase name="Caso del PDF CB-053: nota=5.0, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-054: nota=5.0, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-055: nota=5.0, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-056: nota=5.0, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-057: nota=5.0, renta=15000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-058: nota=5.0, renta=15000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-059: nota=5.0, renta=15000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-060: nota=5.0, renta=15000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-061: nota=5.0, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-062: nota=5.0, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-063: nota=5.0, renta=15000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-064: nota=5.0, renta=15000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-065: nota=5.0, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-066: nota=5.0, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-067: nota=5.0, renta=19999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-068: nota=5.0, renta=19999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-069: nota=5.0, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-070: nota=5.0, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-071: nota=5.0, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-072: nota=5.0, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-073: nota=5.0, renta=20000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-074: nota=5.0, renta=20000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-075: nota=5.0, renta=20000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-076: nota=5.0, renta=20000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-077: nota=5.0, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-078: nota=5.0, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-079: nota=5.0, renta=20000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-080: nota=5.0, renta=20000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-081: nota=5.0, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-082: nota=5.0, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-083: nota=5.0, renta=29999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-084: nota=5.0, renta=29999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-085: nota=5.0, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-086: nota=5.0, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-087: nota=5.0, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-088: nota=5.0, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-089: nota=5.0, renta=30000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-090: nota=5.0, renta=30000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-091: nota=5.0, renta=30000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-092: nota=5.0, renta=30000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-093: nota=5.0, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-094: nota=5.0, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-095: nota=5.0, renta=30000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-096: nota=5.0, renta=30000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-097: nota=6.5, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-098: nota=6.5, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-099: nota=6.5, renta=14999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-100: nota=6.5, renta=14999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-101: nota=6.5, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-102: nota=6.5, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-103: nota=6.5, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-104: nota=6.5, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-105: nota=6.5, renta=15000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-106: nota=6.5, renta=15000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-107: nota=6.5, renta=15000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-108: nota=6.5, renta=15000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-109: nota=6.5, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-110: nota=6.5, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-111: nota=6.5, renta=15000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-112: nota=6.5, renta=15000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-113: nota=6.5, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-114: nota=6.5, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-115: nota=6.5, renta=19999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-116: nota=6.5, renta=19999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-117: nota=6.5, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-118: nota=6.5, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-119: nota=6.5, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-120: nota=6.5, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-121: nota=6.5, renta=20000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-122: nota=6.5, renta=20000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-123: nota=6.5, renta=20000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-124: nota=6.5, renta=20000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-125: nota=6.5, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-126: nota=6.5, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-127: nota=6.5, renta=20000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-128: nota=6.5, renta=20000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-129: nota=6.5, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-130: nota=6.5, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-131: nota=6.5, renta=29999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-132: nota=6.5, renta=29999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-133: nota=6.5, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-134: nota=6.5, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-135: nota=6.5, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-136: nota=6.5, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-137: nota=6.5, renta=30000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-138: nota=6.5, renta=30000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-139: nota=6.5, renta=30000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-140: nota=6.5, renta=30000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-141: nota=6.5, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-142: nota=6.5, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-143: nota=6.5, renta=30000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-144: nota=6.5, renta=30000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-145: nota=8.4, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-146: nota=8.4, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-147: nota=8.4, renta=14999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-148: nota=8.4, renta=14999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-149: nota=8.4, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-150: nota=8.4, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-151: nota=8.4, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-152: nota=8.4, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-153: nota=8.4, renta=15000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-154: nota=8.4, renta=15000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-155: nota=8.4, renta=15000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-156: nota=8.4, renta=15000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-157: nota=8.4, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-158: nota=8.4, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-159: nota=8.4, renta=15000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-160: nota=8.4, renta=15000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-161: nota=8.4, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-162: nota=8.4, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-163: nota=8.4, renta=19999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-164: nota=8.4, renta=19999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-165: nota=8.4, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-166: nota=8.4, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-167: nota=8.4, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-168: nota=8.4, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-169: nota=8.4, renta=20000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-170: nota=8.4, renta=20000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-171: nota=8.4, renta=20000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-172: nota=8.4, renta=20000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-173: nota=8.4, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-174: nota=8.4, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-175: nota=8.4, renta=20000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-176: nota=8.4, renta=20000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-177: nota=8.4, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-178: nota=8.4, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-179: nota=8.4, renta=29999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-180: nota=8.4, renta=29999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-181: nota=8.4, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-182: nota=8.4, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-183: nota=8.4, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-184: nota=8.4, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-185: nota=8.4, renta=30000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-186: nota=8.4, renta=30000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-187: nota=8.4, renta=30000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-188: nota=8.4, renta=30000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-189: nota=8.4, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-190: nota=8.4, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-191: nota=8.4, renta=30000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-192: nota=8.4, renta=30000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-193: nota=8.45, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-194: nota=8.45, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-195: nota=8.45, renta=14999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-196: nota=8.45, renta=14999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-197: nota=8.45, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-198: nota=8.45, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-199: nota=8.45, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-200: nota=8.45, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-201: nota=8.45, renta=15000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-202: nota=8.45, renta=15000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-203: nota=8.45, renta=15000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-204: nota=8.45, renta=15000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-205: nota=8.45, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-206: nota=8.45, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-207: nota=8.45, renta=15000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-208: nota=8.45, renta=15000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-209: nota=8.45, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-210: nota=8.45, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-211: nota=8.45, renta=19999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-212: nota=8.45, renta=19999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-213: nota=8.45, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-214: nota=8.45, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-215: nota=8.45, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-216: nota=8.45, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-217: nota=8.45, renta=20000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-218: nota=8.45, renta=20000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-219: nota=8.45, renta=20000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-220: nota=8.45, renta=20000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-221: nota=8.45, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-222: nota=8.45, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-223: nota=8.45, renta=20000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-224: nota=8.45, renta=20000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-225: nota=8.45, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-226: nota=8.45, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-227: nota=8.45, renta=29999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-228: nota=8.45, renta=29999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-229: nota=8.45, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-230: nota=8.45, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-231: nota=8.45, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-232: nota=8.45, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-233: nota=8.45, renta=30000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-234: nota=8.45, renta=30000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-235: nota=8.45, renta=30000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-236: nota=8.45, renta=30000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-237: nota=8.45, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-238: nota=8.45, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-239: nota=8.45, renta=30000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-240: nota=8.45, renta=30000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-241: nota=8.5, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-242: nota=8.5, renta=14999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-243: nota=8.5, renta=14999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-244: nota=8.5, renta=14999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-245: nota=8.5, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-246: nota=8.5, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-247: nota=8.5, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-248: nota=8.5, renta=14999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-249: nota=8.5, renta=15000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-250: nota=8.5, renta=15000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-251: nota=8.5, renta=15000, distancia=50, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-252: nota=8.5, renta=15000, distancia=50, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-253: nota=8.5, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-254: nota=8.5, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-255: nota=8.5, renta=15000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-256: nota=8.5, renta=15000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-257: nota=8.5, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-258: nota=8.5, renta=19999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-259: nota=8.5, renta=19999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-260: nota=8.5, renta=19999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-261: nota=8.5, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-262: nota=8.5, renta=19999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-263: nota=8.5, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-264: nota=8.5, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-265: nota=8.5, renta=20000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-266: nota=8.5, renta=20000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-267: nota=8.5, renta=20000, distancia=50, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-268: nota=8.5, renta=20000, distancia=50, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-269: nota=8.5, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-270: nota=8.5, renta=20000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-271: nota=8.5, renta=20000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.002"/>
+  <testcase name="Caso del PDF CB-272: nota=8.5, renta=20000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-273: nota=8.5, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-274: nota=8.5, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-275: nota=8.5, renta=29999.99, distancia=50, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-276: nota=8.5, renta=29999.99, distancia=50, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-277: nota=8.5, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-278: nota=8.5, renta=29999.99, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-279: nota=8.5, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-280: nota=8.5, renta=29999.99, distancia=50.01, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-281: nota=8.5, renta=30000, distancia=50, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-282: nota=8.5, renta=30000, distancia=50, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-283: nota=8.5, renta=30000, distancia=50, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-284: nota=8.5, renta=30000, distancia=50, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-285: nota=8.5, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-286: nota=8.5, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
+  <testcase name="Caso del PDF CB-287: nota=8.5, renta=30000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.001"/>
+  <testcase name="Caso del PDF CB-288: nota=8.5, renta=30000, distancia=50.01, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.CombinatoriaTest" time="0.0"/>
 </testsuite>
