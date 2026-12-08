@@ -11,7 +11,7 @@ import org.junit.jupiter.api.Test;
 
 /**
  * No sale del PDF: JaCoCo mide también la clase de consola, y sin este test baja la cobertura del proyecto.
- * Justificadlo en la wiki («Informe de pruebas»). AJUSTAR si la Pareja 2 cambia Main (por ejemplo, si lee datos del teclado).
+ * Está justificado en la página «Informe de pruebas» de la wiki.
  */
 @DisplayName("Consola · Main")
 class MainTest {
