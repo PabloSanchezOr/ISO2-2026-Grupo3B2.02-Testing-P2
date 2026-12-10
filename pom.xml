@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  pom.xml del P2 (commit e99af0e de develop, 07/12) con lo que añade el Paso 3 (Pareja 1).
-  Si la Pareja 2 vuelve a cambiar su pom.xml, NO copiéis este fichero entero:
-  copiad solo los bloques entre «PASO 3 (desde aquí)» y «PASO 3 (hasta aquí)» y la sección <reporting>.
+  pom.xml del P2 (código de la Pareja 2, commit e99af0e de develop) con lo que añade el Paso 3 (Pareja 1):
+  Surefire, JaCoCo con check de al menos el 80 % de instrucciones y de ramas, y los informes de mvn site.
+  Lo del Paso 3 va entre «PASO 3 (desde aquí)» y «PASO 3 (hasta aquí)», más la sección <reporting>.
 -->
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
