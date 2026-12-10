@@ -9,16 +9,16 @@ public class Estudiante {
 
     public Estudiante(double notaMedia, double rentaFamiliar, double distanciaKm,
                       double gradoDiscapacidad, int numeroHermanos) {
-        if (notaMedia < 0.0 || notaMedia > 10.0) {
+        if (Double.isNaN(notaMedia) || notaMedia < 0.0 || notaMedia > 10.0) {
             throw new IllegalArgumentException("La nota media debe estar entre 0 y 10");
         }
-        if (rentaFamiliar < 0.0) {
+        if (Double.isNaN(rentaFamiliar) || rentaFamiliar < 0.0) {
             throw new IllegalArgumentException("La renta familiar no puede ser negativa");
         }
-        if (distanciaKm < 0.0) {
+        if (Double.isNaN(distanciaKm) || distanciaKm < 0.0) {
             throw new IllegalArgumentException("La distancia al campus no puede ser negativa");
         }
-        if (gradoDiscapacidad < 0.0 || gradoDiscapacidad > 100.0) {
+        if (Double.isNaN(gradoDiscapacidad) || gradoDiscapacidad < 0.0 || gradoDiscapacidad > 100.0) {
             throw new IllegalArgumentException("El grado de discapacidad debe estar entre 0 y 100");
         }
         if (numeroHermanos < 0) {
