@@ -50,8 +50,8 @@ La Pareja 2 usó herramientas de IA como apoyo en este Paso 1.
 - **Pablo Sánchez** usó Gemini (Google) como apoyo durante este Paso 1.
 
 **Revisión:**
-- Pedro aplicó los arreglos de la revisión de Jorge en `develop`, los llevó a `main` con una PR (commits `e99af0e` y `9dbd429`) y comentó el commit en el issue #77.
-- Pablo: PENDIENTE-DE-PABLO
+- Pedro aplicó los arreglos de la revisión de Jorge en `develop` y los llevó a `main` con una PR (commits `e99af0e` y `9dbd429`): cambió el `artifactId`, cerró el bloque de código del README, añadió cómo compilar y ejecutar y documentó las decisiones D-04 a D-07. Comprobó que el proyecto compila con `mvn clean compile` y que los ejemplos de la tabla del README dan el resultado indicado, y comentó el commit con los arreglos en el issue #77.
+- Jorge Prado (Pareja 1) revisó el código del Paso 1 y pidió esos arreglos el 07/12.
 
 ## Compilación y ejecución
 
