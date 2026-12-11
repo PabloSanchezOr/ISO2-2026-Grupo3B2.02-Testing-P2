@@ -47,10 +47,11 @@ Reglas del enunciado:
 La Pareja 2 usó herramientas de IA como apoyo en este Paso 1.
 
 - **Pedro de la Fuente** usó Claude (Anthropic, desde claude.ai) para los arreglos del 07/12 pedidos en la revisión de Jorge: el cambio del `artifactId`, el cierre del README con cómo compilar y ejecutar, las decisiones D-04 a D-07 y la excepción `BecaAmbiguaException` (commit `e99af0e`).
-- **Pablo Sánchez** usó Gemini (Google) como apoyo durante este Paso 1.
+- **Pablo Sánchez** usó Claude (Anthropic, desde claude.ai) como apoyo durante este Paso 1, para implementar el programa y redactar el README. No usó otras herramientas de IA.
 
 **Revisión:**
 - Pedro aplicó los arreglos de la revisión de Jorge en `develop` y los llevó a `main` con una PR (commits `e99af0e` y `9dbd429`): cambió el `artifactId`, cerró el bloque de código del README, añadió cómo compilar y ejecutar y documentó las decisiones D-04 a D-07. Comprobó que el proyecto compila con `mvn clean compile` y que los ejemplos de la tabla del README dan el resultado indicado, y comentó el commit con los arreglos en el issue #77.
+- Pablo revisó el código y el README propuestos antes de subirlos y comprobó que el programa compila y da los resultados de los ejemplos del README.
 - Jorge Prado (Pareja 1) revisó el código del Paso 1 y pidió esos arreglos el 07/12.
 
 ## Compilación y ejecución
