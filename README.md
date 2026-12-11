@@ -44,11 +44,15 @@ Reglas del enunciado:
 
 ## Uso de IA
 
-La Pareja 2 usó una herramienta de IA como apoyo en este Paso 1.
+La Pareja 2 usó herramientas de IA como apoyo en este Paso 1.
 
 - **Pedro de la Fuente** usó Claude (Anthropic, desde claude.ai) para los arreglos del 07/12 pedidos en la revisión de Jorge: el cambio del `artifactId`, el cierre del README con cómo compilar y ejecutar, las decisiones D-04 a D-07 y la excepción `BecaAmbiguaException` (commit `e99af0e`).
+- **Pablo Sánchez** usó Claude (Anthropic, desde claude.ai) como apoyo durante este Paso 1, para implementar el programa y redactar el README. No usó otras herramientas de IA.
 
-**Qué hizo Pedro:** aplicó los arreglos de la revisión de Jorge en `develop` y los llevó a `main` con una PR (commits `e99af0e` y `9dbd429`): cambió el `artifactId`, cerró el bloque de código del README y añadió cómo compilar y ejecutar, y documentó las decisiones D-04 a D-07. (*) Comprobó que el proyecto compila con `mvn clean compile` y que los ejemplos de la tabla del README dan el resultado indicado. Comentó en el issue #77 el commit con los arreglos.
+**Revisión:**
+- Pedro aplicó los arreglos de la revisión de Jorge en `develop` y los llevó a `main` con una PR (commits `e99af0e` y `9dbd429`): cambió el `artifactId`, cerró el bloque de código del README, añadió cómo compilar y ejecutar y documentó las decisiones D-04 a D-07. Comprobó que el proyecto compila con `mvn clean compile` y que los ejemplos de la tabla del README dan el resultado indicado, y comentó el commit con los arreglos en el issue #77.
+- Pablo revisó el código y el README propuestos antes de subirlos y comprobó que el programa compila y da los resultados de los ejemplos del README.
+- Jorge Prado (Pareja 1) revisó el código del Paso 1 y pidió esos arreglos el 07/12.
 
 ## Compilación y ejecución
 
@@ -59,7 +63,7 @@ mvn clean compile
 java -cp target/classes es.uclm.esi.iso2.becas.Main
 ```
 
-El proyecto se empaqueta con `mvn package`. No incluye tests: los escribe otro equipo en el Paso 3.
+El proyecto se empaqueta con `mvn package`. Los tests del Paso 3 (Pareja 1) están en `src/test`: `./mvnw clean verify site` (en Windows, `mvnw.cmd clean verify site`) ejecuta los 490 tests y genera los informes de Surefire y JaCoCo en `target/site`. Los informes generados se versionan solo en la rama `hotfix`.
 
 ## Ejemplos
 
@@ -72,3 +76,10 @@ El proyecto se empaqueta con `mvn package`. No incluye tests: los escribe otro e
 | 8,45 | 40.000 | 10 | 0 | 0 | Sin beca |
 | 9,0 | 10.000 | 10 | 40 | 1 | `BecaAmbiguaException` (Excelencia e Inclusión) |
 | 8,5 | 30.000 | 10 | 0 | 0 | Sin beca (renta en el límite) |
+
+## Documentación de la Parte Testing
+
+- **Enunciado:** [`docs/enunciado/T2_ESP_2026-27v1.1.pdf`](docs/enunciado/T2_ESP_2026-27v1.1.pdf).
+- **Paso 2 (Equipo 3):** los casos de prueba están en [`docs/ISO2-2026-Grupo3B2.02-Testing-P2.pdf`](docs/ISO2-2026-Grupo3B2.02-Testing-P2.pdf), y el material de apoyo (CSV de cada apartado y script `analisis_becas.py`), en [`docs/paso2/`](docs/paso2/LEEME.md).
+- **Paso 3 (Pareja 1):** tests JUnit en `src/test` y en la rama `hotfix`, con los informes de Surefire y JaCoCo. Los resultados están en la página [Informe de pruebas](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/wiki/Informe-de-pruebas) de la wiki.
+- **Fallo encontrado:** el constructor de `Estudiante` aceptaba NaN ([issue #2](https://github.com/PabloSanchezOr/ISO2-2026-Grupo3B2.02-Testing-P2/issues/2)). Se corrigió en `hotfix` con la PR #4 y está también en `develop`.
