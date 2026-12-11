@@ -42,6 +42,17 @@ Reglas del enunciado:
 - **D-06 (ninguna beca):** si no se cumple ninguna regla, se devuelve `TipoBeca.SIN_BECA`.
 - **D-07 (estudiante nulo):** `determinarBeca(null)` lanza `NullPointerException`.
 
+## Uso de IA
+
+La Pareja 2 usó herramientas de IA como apoyo en este Paso 1.
+
+- **Pedro de la Fuente** usó Claude (Anthropic, desde claude.ai) para los arreglos del 07/12 pedidos en la revisión de Jorge: el cambio del `artifactId`, el cierre del README con cómo compilar y ejecutar, las decisiones D-04 a D-07 y la excepción `BecaAmbiguaException` (commit `e99af0e`).
+- **Pablo Sánchez** usó Gemini (Google) como apoyo durante este Paso 1.
+
+**Revisión:**
+- Pedro aplicó los arreglos de la revisión de Jorge en `develop`, los llevó a `main` con una PR (commits `e99af0e` y `9dbd429`) y comentó el commit en el issue #77.
+- Pablo: PENDIENTE-DE-PABLO
+
 ## Compilación y ejecución
 
 Requisitos: Java 17 y Apache Maven 3.x.
