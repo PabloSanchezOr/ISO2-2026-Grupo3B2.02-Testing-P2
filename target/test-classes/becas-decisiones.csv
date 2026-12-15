@@ -1,0 +1,12 @@
+caso,notaMedia,rentaFamiliar,distanciaKm,gradoDiscapacidad,numeroHermanos,esperado
+CD-02,-0.01,45000,20,0,0,IllegalArgumentException
+CD-03,7.0,-0.01,20,0,0,IllegalArgumentException
+CD-04,7.0,45000,-0.01,0,0,IllegalArgumentException
+CD-05,7.0,45000,20,100.01,0,IllegalArgumentException
+CD-06,7.0,45000,20,0,-1,IllegalArgumentException
+CD-07,9.0,22000,15,0,1,EXCELENCIA
+CD-08,7.0,18000,60,0,0,RESIDENCIA
+CD-09,6.0,10000,10,0,3,FAMILIA_NUMEROSA
+CD-10,5.5,40000,10,33,0,INCLUSION
+CD-11,7.0,45000,20,0,0,SIN_BECA
+CD-12,9.0,10000,10,40,1,BecaAmbiguaException

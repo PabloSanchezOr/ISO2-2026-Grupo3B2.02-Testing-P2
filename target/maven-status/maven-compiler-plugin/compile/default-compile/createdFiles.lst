@@ -1,0 +1,6 @@
+es\uclm\esi\iso2\becas\TipoBeca.class
+es\uclm\esi\iso2\becas\BecaServiceImpl.class
+es\uclm\esi\iso2\becas\Estudiante.class
+es\uclm\esi\iso2\becas\IBecaService.class
+es\uclm\esi\iso2\becas\BecaAmbiguaException.class
+es\uclm\esi\iso2\becas\Main.class

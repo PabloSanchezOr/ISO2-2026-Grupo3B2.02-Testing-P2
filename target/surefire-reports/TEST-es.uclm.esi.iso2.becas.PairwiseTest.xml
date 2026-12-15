@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="es.uclm.esi.iso2.becas.PairwiseTest" time="0.068" tests="133" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\jpnov\AppData\Local\Temp\iso2-p2-final\target\test-classes;C:\Users\jpnov\AppData\Local\Temp\iso2-p2-final\target\classes;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.3\junit-jupiter-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.3\junit-jupiter-api-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\jpnov\.m2\repository\org\junit\platform\junit-platform-commons\1.11.3\junit-platform-commons-1.11.3.jar;C:\Users\jpnov\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.3\junit-jupiter-params-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.3\junit-jupiter-engine-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\junit\platform\junit-platform-engine\1.11.3\junit-platform-engine-1.11.3.jar;"/>
+    <property name="java.vm.vendor" value="JetBrains s.r.o."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://openjdk.org/"/>
+    <property name="user.timezone" value="Europe/Madrid"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ES"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Android\Android Studio\jbr\bin"/>
+    <property name="sun.java.command" value="C:\Users\jpnov\AppData\Local\Temp\surefire17579775346786752246\surefirebooter-20261208201738758_3.jar C:\Users\jpnov\AppData\Local\Temp\surefire17579775346786752246 2026-12-08T20-17-38_625-jvmRun1 surefire-20261208201738758_1tmp surefire_0-20261208201738758_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\jpnov\AppData\Local\Temp\iso2-p2-final\target\test-classes;C:\Users\jpnov\AppData\Local\Temp\iso2-p2-final\target\classes;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.3\junit-jupiter-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.3\junit-jupiter-api-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\jpnov\.m2\repository\org\junit\platform\junit-platform-commons\1.11.3\junit-platform-commons-1.11.3.jar;C:\Users\jpnov\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.3\junit-jupiter-params-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.3\junit-jupiter-engine-5.11.3.jar;C:\Users\jpnov\.m2\repository\org\junit\platform\junit-platform-engine\1.11.3\junit-platform-engine-1.11.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\jpnov"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="C:\Program Files\Android\Android Studio\jbr"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\jpnov\AppData\Local\Temp\iso2-p2-final"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="intellij.os.virtualization" value="none"/>
+    <property name="jbr.virtualization.information" value="Hyper-V role"/>
+    <property name="surefire.real.class.path" value="C:\Users\jpnov\AppData\Local\Temp\surefire17579775346786752246\surefirebooter-20261208201738758_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.3+-15898627-b508.16"/>
+    <property name="user.name" value="jpnov"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\jpnov\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\jpnov\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.3"/>
+    <property name="user.dir" value="C:\Users\jpnov\AppData\Local\Temp\iso2-p2-final"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Android\Android Studio\jbr\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Android\Android Studio\jbr\bin;C:\Users\jpnov\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\jpnov\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Windows\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Git\cmd;C:\Program Files (x86)\cloudflared;C:\Program Files\WSL;C:\Program Files\nodejs;C:\Program Files\GitHub CLI;C:\Users\jpnov\AppData\Local\Programs\OpenAI\Codex\bin;C:\Users\jpnov\.local\bin;C:\Users\jpnov\AppData\Local\agy\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0;C:\Windows\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\MySQL\MySQL Shell 8.0\bin;C:\Users\jpnov\AppData\Local\Microsoft\WindowsApps;C:\Users\jpnov\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\jpnov\.dotnet\tools;C:\Program Files\swipl\bin;C:\Users\jpnov\.dotnet\tools;C:\Users\jpnov\maven\apache-maven-3.9.4\bin;C:\Users\jpnov\AppData\Local\GitHubDesktop\bin;C:\Users\jpnov\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\jpnov\AppData\Local\Programs\Antigravity IDE\bin;C:\Users\jpnov\AppData\Local\GitHubCopilotCLI;C:\Users\jpnov\AppData\Roaming\npm;C:\Users\jpnov\AppData\Local\Microsoft\WinGet\Packages\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="JetBrains s.r.o."/>
+    <property name="java.vm.version" value="25.0.3+-15898627-b508.16"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="Caso del PDF PW-001: nota=8.5, renta=15000, distancia=49.99, discapacidad=65, hermanos=5 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.002"/>
+  <testcase name="Caso del PDF PW-002: nota=8.4, renta=45000, distancia=0, discapacidad=15, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-003: nota=5.0, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=2147483647 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-004: nota=6.5, renta=20000, distancia=20, discapacidad=65, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-005: nota=10, renta=20000, distancia=120, discapacidad=15, hermanos=1 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-006: nota=5.0, renta=0, distancia=0, discapacidad=100, hermanos=1 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-007: nota=4.99, renta=19999.99, distancia=120, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-008: nota=7.5, renta=45000, distancia=20, discapacidad=0, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-009: nota=0, renta=0, distancia=50, discapacidad=0, hermanos=2147483647 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-010: nota=10, renta=25000, distancia=50.01, discapacidad=65, hermanos=0 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-011: nota=10, renta=14999.99, distancia=0, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-012: nota=7.5, renta=10000, distancia=49.99, discapacidad=15, hermanos=3 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-013: nota=3.0, renta=14999.99, distancia=49.99, discapacidad=33, hermanos=1 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-014: nota=6.49, renta=45000, distancia=50.01, discapacidad=100, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-015: nota=5.0, renta=10000, distancia=120, discapacidad=0, hermanos=5 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-016: nota=10, renta=45000, distancia=50, discapacidad=33, hermanos=5 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-017: nota=8.5, renta=17000, distancia=20, discapacidad=100, hermanos=0 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-018: nota=9.2, renta=30000, distancia=50, discapacidad=100, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-019: nota=7.5, renta=29999.99, distancia=0, discapacidad=65, hermanos=2147483647 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-020: nota=8.45, renta=20000, distancia=49.99, discapacidad=32.99, hermanos=2147483647 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-021: nota=3.0, renta=15000, distancia=0, discapacidad=0, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-022: nota=8.4, renta=17000, distancia=120, discapacidad=65, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-023: nota=9.2, renta=25000, distancia=20, discapacidad=32.99, hermanos=1 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-024: nota=6.5, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=5 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-025: nota=6.49, renta=29999.99, distancia=50, discapacidad=32.99, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-026: nota=0, renta=19999.99, distancia=20, discapacidad=15, hermanos=5 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-027: nota=4.99, renta=30000, distancia=49.99, discapacidad=0, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-028: nota=8.45, renta=29999.99, distancia=50.01, discapacidad=0, hermanos=1 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-029: nota=7.5, renta=15000, distancia=120, discapacidad=33, hermanos=0 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-030: nota=8.5, renta=0, distancia=50.01, discapacidad=15, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-031: nota=6.5, renta=25000, distancia=120, discapacidad=100, hermanos=2147483647 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-032: nota=4.99, renta=10000, distancia=50, discapacidad=65, hermanos=1 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-033: nota=3.0, renta=17000, distancia=50, discapacidad=15, hermanos=2147483647 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-034: nota=8.45, renta=14999.99, distancia=20, discapacidad=33, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-035: nota=0, renta=29999.99, distancia=49.99, discapacidad=100, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.002"/>
+  <testcase name="Caso del PDF PW-036: nota=6.49, renta=17000, distancia=0, discapacidad=33, hermanos=5 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-037: nota=8.4, renta=14999.99, distancia=50.01, discapacidad=100, hermanos=5 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-038: nota=9.2, renta=45000, distancia=120, discapacidad=65, hermanos=2147483647 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-039: nota=6.49, renta=15000, distancia=20, discapacidad=15, hermanos=2147483647 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-040: nota=8.5, renta=25000, distancia=50, discapacidad=0, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-041: nota=4.99, renta=20000, distancia=50.01, discapacidad=33, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-042: nota=3.0, renta=10000, distancia=50.01, discapacidad=100, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-043: nota=3.0, renta=0, distancia=120, discapacidad=32.99, hermanos=5 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-044: nota=8.45, renta=19999.99, distancia=50, discapacidad=65, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-045: nota=8.4, renta=30000, distancia=20, discapacidad=33, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-046: nota=9.2, renta=17000, distancia=50.01, discapacidad=0, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-047: nota=6.5, renta=10000, distancia=0, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-048: nota=5.0, renta=29999.99, distancia=20, discapacidad=15, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-049: nota=0, renta=15000, distancia=50.01, discapacidad=32.99, hermanos=1 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-050: nota=5.0, renta=14999.99, distancia=50, discapacidad=65, hermanos=0 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-051: nota=7.5, renta=20000, distancia=50, discapacidad=100, hermanos=5 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-052: nota=8.45, renta=25000, distancia=0, discapacidad=15, hermanos=5 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-053: nota=6.5, renta=19999.99, distancia=49.99, discapacidad=0, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-054: nota=9.2, renta=0, distancia=49.99, discapacidad=33, hermanos=0 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-055: nota=6.49, renta=30000, distancia=120, discapacidad=65, hermanos=1 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-056: nota=8.4, renta=10000, distancia=49.99, discapacidad=32.99, hermanos=2147483647 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-057: nota=8.5, renta=30000, distancia=0, discapacidad=33, hermanos=2147483647 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-058: nota=4.99, renta=14999.99, distancia=0, discapacidad=15, hermanos=2147483647 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-059: nota=0, renta=20000, distancia=0, discapacidad=65, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-060: nota=10, renta=0, distancia=20, discapacidad=0, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-061: nota=8.5, renta=45000, distancia=49.99, discapacidad=32.99, hermanos=1 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-062: nota=5.0, renta=17000, distancia=49.99, discapacidad=32.99, hermanos=1 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-063: nota=6.49, renta=25000, distancia=49.99, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-064: nota=8.4, renta=15000, distancia=50, discapacidad=100, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-065: nota=9.2, renta=29999.99, distancia=120, discapacidad=15, hermanos=5 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-066: nota=10, renta=19999.99, distancia=0, discapacidad=100, hermanos=1 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-067: nota=0, renta=14999.99, distancia=120, discapacidad=33, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-068: nota=8.45, renta=17000, distancia=120, discapacidad=100, hermanos=0 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-069: nota=3.0, renta=0, distancia=20, discapacidad=65, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-070: nota=6.5, renta=17000, distancia=50, discapacidad=15, hermanos=1 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-071: nota=7.5, renta=0, distancia=50.01, discapacidad=32.99, hermanos=1 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-072: nota=4.99, renta=0, distancia=20, discapacidad=100, hermanos=5 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-073: nota=8.4, renta=20000, distancia=50.01, discapacidad=0, hermanos=1 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-074: nota=10, renta=29999.99, distancia=49.99, discapacidad=33, hermanos=2147483647 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-075: nota=6.49, renta=10000, distancia=20, discapacidad=0, hermanos=2147483647 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-076: nota=5.0, renta=30000, distancia=49.99, discapacidad=15, hermanos=2 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-077: nota=8.5, renta=14999.99, distancia=120, discapacidad=0, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-078: nota=9.2, renta=15000, distancia=0, discapacidad=15, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-079: nota=4.99, renta=25000, distancia=20, discapacidad=15, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-080: nota=3.0, renta=25000, distancia=20, discapacidad=100, hermanos=1 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-081: nota=3.0, renta=45000, distancia=50.01, discapacidad=100, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-082: nota=9.2, renta=19999.99, distancia=50, discapacidad=33, hermanos=0 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-083: nota=0, renta=10000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-084: nota=6.5, renta=14999.99, distancia=50, discapacidad=0, hermanos=5 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-085: nota=6.5, renta=45000, distancia=120, discapacidad=0, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-086: nota=8.5, renta=19999.99, distancia=50.01, discapacidad=33, hermanos=2147483647 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-087: nota=3.0, renta=30000, distancia=50, discapacidad=33, hermanos=2147483647 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-088: nota=7.5, renta=19999.99, distancia=0, discapacidad=33, hermanos=2147483647 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-089: nota=8.4, renta=29999.99, distancia=49.99, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-090: nota=4.99, renta=15000, distancia=20, discapacidad=100, hermanos=2147483647 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-091: nota=8.45, renta=45000, distancia=120, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-092: nota=3.0, renta=20000, distancia=0, discapacidad=32.99, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-093: nota=8.5, renta=10000, distancia=50.01, discapacidad=32.99, hermanos=0 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-094: nota=0, renta=30000, distancia=20, discapacidad=32.99, hermanos=1 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-095: nota=6.49, renta=19999.99, distancia=20, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-096: nota=9.2, renta=20000, distancia=20, discapacidad=65, hermanos=2 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-097: nota=7.5, renta=17000, distancia=0, discapacidad=33, hermanos=1 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-098: nota=0, renta=25000, distancia=0, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.002"/>
+  <testcase name="Caso del PDF PW-099: nota=8.45, renta=30000, distancia=50.01, discapacidad=65, hermanos=0 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-100: nota=4.99, renta=29999.99, distancia=49.99, discapacidad=100, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-101: nota=5.0, renta=15000, distancia=0, discapacidad=100, hermanos=1 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-102: nota=10, renta=15000, distancia=0, discapacidad=0, hermanos=3 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-103: nota=8.45, renta=0, distancia=20, discapacidad=100, hermanos=1 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-104: nota=6.49, renta=0, distancia=0, discapacidad=100, hermanos=1 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-105: nota=4.99, renta=45000, distancia=20, discapacidad=32.99, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-106: nota=8.4, renta=0, distancia=20, discapacidad=100, hermanos=5 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-107: nota=10, renta=10000, distancia=120, discapacidad=65, hermanos=5 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-108: nota=5.0, renta=25000, distancia=20, discapacidad=100, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-109: nota=6.5, renta=29999.99, distancia=50, discapacidad=100, hermanos=2147483647 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-110: nota=7.5, renta=30000, distancia=20, discapacidad=33, hermanos=2147483647 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-111: nota=0, renta=17000, distancia=50.01, discapacidad=32.99, hermanos=3 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-112: nota=8.5, renta=20000, distancia=20, discapacidad=33, hermanos=5 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-113: nota=7.5, renta=14999.99, distancia=50.01, discapacidad=32.99, hermanos=2 -&gt; RESIDENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-114: nota=9.2, renta=10000, distancia=120, discapacidad=0, hermanos=1 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-115: nota=3.0, renta=19999.99, distancia=50, discapacidad=0, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-116: nota=10, renta=30000, distancia=50.01, discapacidad=32.99, hermanos=5 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-117: nota=6.49, renta=14999.99, distancia=50, discapacidad=0, hermanos=3 -&gt; FAMILIA_NUMEROSA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-118: nota=5.0, renta=20000, distancia=0, discapacidad=33, hermanos=1 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-119: nota=6.5, renta=15000, distancia=20, discapacidad=33, hermanos=2 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-120: nota=4.99, renta=17000, distancia=49.99, discapacidad=0, hermanos=1 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-121: nota=8.4, renta=19999.99, distancia=50.01, discapacidad=65, hermanos=5 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-122: nota=5.0, renta=45000, distancia=20, discapacidad=65, hermanos=1 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-123: nota=8.45, renta=15000, distancia=50.01, discapacidad=33, hermanos=5 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-124: nota=7.5, renta=25000, distancia=50.01, discapacidad=65, hermanos=3 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-125: nota=8.5, renta=29999.99, distancia=49.99, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-126: nota=6.49, renta=20000, distancia=50, discapacidad=100, hermanos=5 -&gt; INCLUSION" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-127: nota=9.2, renta=14999.99, distancia=0, discapacidad=65, hermanos=2147483647 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-128: nota=10, renta=17000, distancia=120, discapacidad=32.99, hermanos=2 -&gt; EXCELENCIA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-129: nota=3.0, renta=29999.99, distancia=49.99, discapacidad=33, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-130: nota=8.45, renta=10000, distancia=49.99, discapacidad=100, hermanos=3 -&gt; BecaAmbiguaException" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+  <testcase name="Caso del PDF PW-131: nota=0, renta=45000, distancia=0, discapacidad=15, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-132: nota=6.5, renta=0, distancia=50, discapacidad=32.99, hermanos=0 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.0"/>
+  <testcase name="Caso del PDF PW-133: nota=8.4, renta=25000, distancia=0, discapacidad=0, hermanos=2147483647 -&gt; SIN_BECA" classname="es.uclm.esi.iso2.becas.PairwiseTest" time="0.001"/>
+</testsuite>
